@@ -1,0 +1,13 @@
+Service_ID,Service_Name,Service_Category,Environment,Owner_Team,Provider,Tag_Compliance_Status
+SRV-01,EC2,Compute,Prod,Core-Eng,AWS,Compliant
+SRV-02,EC2,Compute,Staging,Core-Eng,AWS,Compliant
+SRV-03,EC2,Compute,Dev,AI-Research,AWS,Compliant
+SRV-04,EC2,Compute,Dev,Untagged,AWS,Non-Compliant
+SRV-05,RDS,Database,Prod,Data-Platform,AWS,Compliant
+SRV-06,RDS,Database,Staging,Data-Platform,AWS,Compliant
+SRV-07,RDS,Database,Dev,Untagged,AWS,Non-Compliant
+SRV-08,EKS,Containers,Prod,Core-Eng,AWS,Compliant
+SRV-09,EKS,Containers,Dev,AI-Research,AWS,Compliant
+SRV-10,S3,Storage,Prod,Data-Platform,AWS,Compliant
+SRV-11,Lambda,Serverless,Prod,Core-Eng,AWS,Compliant
+SRV-12,Lambda,Serverless,Dev,Untagged,AWS,Non-Compliant

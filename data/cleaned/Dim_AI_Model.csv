@@ -1,0 +1,9 @@
+Model_Key,Provider,Model_ID,Model_Name,Model_Tier,Input_Cost_Per_1M,Output_Cost_Per_1M,Cached_Input_Per_1M,Price_Verified_Date
+1,openai,gpt-6-luna,GPT-6 Luna,Economy,0.1,0.5,0.01,2026-11-05T15:08:13Z
+2,openai,gpt-5.5-pro,GPT-5.5 Pro,Flagship,30.0,180.0,,2026-11-05T15:04:50Z
+3,anthropic,claude-haiku-5-5,Claude Haiku 5.5,Economy,0.1,0.5,0.01,2026-11-23T14:49:09Z
+4,anthropic,claude-mythos-5-1,Claude Mythos 5.1,Flagship,10.0,50.0,0.25,2026-11-09T10:27:03Z
+5,google-gemini,gemini-3.1-flash-lite,Gemini 3.1 Flash-Lite,Economy,0.25,1.5,0.025,2026-11-04T11:06:15Z
+6,google-gemini,gemini-3.5-transcribe-live,Gemini 3.5 Transcribe Live,Flagship,3.5,21.0,,2026-11-23T14:49:30Z
+7,deepseek,deepseek-flash,DeepSeek V4.1 Flash,Economy,0.3,1.2,0.006,2026-11-05T13:13:48Z
+8,deepseek,deepseek-v4-pro,DeepSeek V4 Pro,Flagship,1.32,3.96,0.044,2026-11-05T13:13:54Z

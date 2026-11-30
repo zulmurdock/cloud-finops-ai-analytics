@@ -1,0 +1,81 @@
+Customer_ID,Company_Name,Tier,Monthly_Subscription_Fee,Industry,Region,Usage_Profile
+CUST-001,Account_001,Starter,499,SaaS,North America,Standard
+CUST-002,Account_002,Starter,499,Logistics,India,Standard
+CUST-003,Account_003,Starter,499,E-Commerce,APAC,Power_User
+CUST-004,Account_004,Starter,499,Logistics,North America,Standard
+CUST-005,Account_005,Starter,499,Logistics,Europe,Standard
+CUST-006,Account_006,Starter,499,HealthTech,Europe,Standard
+CUST-007,Account_007,Starter,499,E-Commerce,India,Power_User
+CUST-008,Account_008,Starter,499,E-Commerce,India,Standard
+CUST-009,Account_009,Starter,499,E-Commerce,APAC,Standard
+CUST-010,Account_010,Starter,499,Logistics,Europe,Standard
+CUST-011,Account_011,Starter,499,SaaS,Europe,Standard
+CUST-012,Account_012,Starter,499,E-Commerce,India,Standard
+CUST-013,Account_013,Starter,499,EdTech,Europe,Standard
+CUST-014,Account_014,Starter,499,Logistics,North America,Power_User
+CUST-015,Account_015,Starter,499,HealthTech,North America,Standard
+CUST-016,Account_016,Starter,499,SaaS,North America,Standard
+CUST-017,Account_017,Starter,499,EdTech,North America,Standard
+CUST-018,Account_018,Starter,499,EdTech,Europe,Standard
+CUST-019,Account_019,Starter,499,HealthTech,North America,Standard
+CUST-020,Account_020,Starter,499,SaaS,North America,Standard
+CUST-021,Account_021,Starter,499,Logistics,North America,Standard
+CUST-022,Account_022,Starter,499,FinTech,North America,Standard
+CUST-023,Account_023,Starter,499,SaaS,APAC,Standard
+CUST-024,Account_024,Starter,499,HealthTech,APAC,Standard
+CUST-025,Account_025,Starter,499,EdTech,Europe,Standard
+CUST-026,Account_026,Starter,499,Logistics,India,Standard
+CUST-027,Account_027,Starter,499,SaaS,APAC,Standard
+CUST-028,Account_028,Starter,499,FinTech,India,Standard
+CUST-029,Account_029,Starter,499,FinTech,India,Standard
+CUST-030,Account_030,Starter,499,E-Commerce,Europe,Standard
+CUST-031,Account_031,Starter,499,E-Commerce,North America,Standard
+CUST-032,Account_032,Starter,499,HealthTech,North America,Standard
+CUST-033,Account_033,Starter,499,SaaS,APAC,Standard
+CUST-034,Account_034,Starter,499,SaaS,APAC,Standard
+CUST-035,Account_035,Starter,499,EdTech,Europe,Standard
+CUST-036,Account_036,Starter,499,EdTech,North America,Standard
+CUST-037,Account_037,Starter,499,EdTech,Europe,Standard
+CUST-038,Account_038,Starter,499,E-Commerce,North America,Standard
+CUST-039,Account_039,Starter,499,SaaS,India,Standard
+CUST-040,Account_040,Starter,499,SaaS,India,Standard
+CUST-041,Account_041,Pro,2499,FinTech,APAC,Standard
+CUST-042,Account_042,Pro,2499,E-Commerce,North America,Power_User
+CUST-043,Account_043,Pro,2499,Logistics,North America,Standard
+CUST-044,Account_044,Pro,2499,E-Commerce,North America,Standard
+CUST-045,Account_045,Pro,2499,Logistics,APAC,Standard
+CUST-046,Account_046,Pro,2499,FinTech,North America,Standard
+CUST-047,Account_047,Pro,2499,HealthTech,Europe,Standard
+CUST-048,Account_048,Pro,2499,SaaS,North America,Power_User
+CUST-049,Account_049,Pro,2499,FinTech,India,Standard
+CUST-050,Account_050,Pro,2499,SaaS,Europe,Standard
+CUST-051,Account_051,Pro,2499,EdTech,Europe,Standard
+CUST-052,Account_052,Pro,2499,HealthTech,APAC,Standard
+CUST-053,Account_053,Pro,2499,HealthTech,North America,Standard
+CUST-054,Account_054,Pro,2499,FinTech,Europe,Standard
+CUST-055,Account_055,Pro,2499,HealthTech,Europe,Power_User
+CUST-056,Account_056,Pro,2499,Logistics,North America,Standard
+CUST-057,Account_057,Pro,2499,HealthTech,India,Standard
+CUST-058,Account_058,Pro,2499,SaaS,Europe,Standard
+CUST-059,Account_059,Pro,2499,SaaS,APAC,Standard
+CUST-060,Account_060,Pro,2499,SaaS,India,Standard
+CUST-061,Account_061,Pro,2499,SaaS,Europe,Standard
+CUST-062,Account_062,Pro,2499,Logistics,North America,Standard
+CUST-063,Account_063,Pro,2499,E-Commerce,North America,Standard
+CUST-064,Account_064,Pro,2499,EdTech,Europe,Standard
+CUST-065,Account_065,Pro,2499,FinTech,North America,Standard
+CUST-066,Account_066,Pro,2499,SaaS,Europe,Standard
+CUST-067,Account_067,Pro,2499,HealthTech,India,Standard
+CUST-068,Account_068,Pro,2499,SaaS,North America,Standard
+CUST-069,Account_069,Enterprise,9500,HealthTech,North America,Standard
+CUST-070,Account_070,Enterprise,9500,EdTech,North America,Standard
+CUST-071,Account_071,Enterprise,9500,EdTech,India,Standard
+CUST-072,Account_072,Enterprise,9500,EdTech,North America,Standard
+CUST-073,Account_073,Enterprise,9500,HealthTech,Europe,Standard
+CUST-074,Account_074,Enterprise,9500,SaaS,North America,Standard
+CUST-075,Account_075,Enterprise,9500,EdTech,North America,Standard
+CUST-076,Account_076,Enterprise,9500,Logistics,North America,Standard
+CUST-077,Account_077,Enterprise,9500,HealthTech,North America,Standard
+CUST-078,Account_078,Enterprise,9500,HealthTech,Europe,Standard
+CUST-079,Account_079,Enterprise,9500,SaaS,Europe,Standard
+CUST-080,Account_080,Enterprise,9500,HealthTech,APAC,Standard

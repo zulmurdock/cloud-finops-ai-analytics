@@ -3,8 +3,8 @@ from urllib.parse import quote_plus
 import pandas as pd
 from sqlalchemy import create_engine, text
 
-USER = "root"
-PASSWORD = quote_plus("Zulnoon@123")
+USER = "your_username"
+PASSWORD = quote_plus("your_password")
 HOST = "localhost"
 PORT = 3306
 DATABASE = "finops_db"

@@ -196,5 +196,5 @@ cloud-finops-ai-analytics/
    python etl/load_finops_to_sql.py
    ```
 3. **Open in Power BI Desktop:**
-   * Launch `powerbi/PulseAI_FinOps_Suite.pbix`.
+   * Launch `powerbi/finops.pbix`.
    * Update your local MySQL server credentials under **Transform data → Data source settings** and click **Refresh**.
